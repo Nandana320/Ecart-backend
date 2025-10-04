@@ -1,0 +1,288 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Zara Floral Midi Dress",
+      "price": 499.99,
+      "img": "https://m.media-amazon.com/images/I/710GmqKxl6L._UY1100_.jpg",
+      "description": "A beautiful floral midi dress from Zara, perfect for spring and summer occasions."
+    },
+    {
+      "id": "2",
+      "name": "H&M A-Line Summer Dress",
+      "price": 350,
+      "img": "https://image.hm.com/assets/hm/a2/34/a234bba659ccc1b76310dfb4c8d758c8fd138339.jpg",
+      "description": "Lightweight A-line summer dress from H&M, perfect for casual outings or brunch."
+    },
+    {
+      "id": "3",
+      "name": "Forever 21 Polka Dot Dress",
+      "price": 420,
+      "img": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/25109782/2024/7/29/697b49a9-ac8b-4c99-9cba-3d2a7abac0771722254779757-FOREVER-21-Yellow-Polka-Dots-Printed-Puff-Sleeves-Smocked-A--1.jpg",
+      "description": "Yellow polka dot dress from Forever 21 with puff sleeves and smocked waist for a cute, playful look."
+    },
+    {
+      "id": "4",
+      "name": "Mango Sleeveless Dress",
+      "price": 550,
+      "img": "https://bougainvillealife.in/cdn/shop/files/2-2.jpg?v=1729060312",
+      "description": "Elegant sleeveless dress from Mango, great for evening events and parties."
+    },
+    {
+      "id": "5",
+      "name": "Uniqlo Cotton Shirt Dress",
+      "price": 600,
+      "img": "https://api.fastretailing.com/ugc/v1/uq/uk/SR_IMAGES/ugc_stylehint_uq_uk_photo_230803_1147423_r-600-800",
+      "description": "Comfortable cotton shirt dress from Uniqlo, perfect for office or casual wear."
+    },
+    {
+      "id": "6",
+      "name": "Bershka Striped Mini Dress",
+      "price": 480,
+      "img": "https://images.asos-media.com/products/bershka-strappy-tie-back-tiered-smock-mini-dress-in-stripe-multi/200616796-1-multi?$XXL$",
+      "description": "Trendy striped mini dress from Bershka, great for daytime outings."
+    },
+    {
+      "id": "7",
+      "name": "Topshop Bodycon Dress",
+      "price": 750,
+      "img": "https://i.pinimg.com/736x/a4/3c/1e/a43c1e4ce7890da067f7a6fa1579e3ee.jpg",
+      "description": "Fitted bodycon dress from Topshop, perfect for parties and night outs."
+    },
+    {
+      "id": "8",
+      "name": "ASOS Wrap Dress",
+      "price": 680,
+      "img": "https://assets.ajio.com/medias/sys_master/root/20240821/t08G/66c5f3661d763220fa8bc67a/-1117Wx1400H-469628815-black-MODEL.jpg",
+      "description": "Chic wrap dress from ASOS that flatters all body types, ideal for office or casual events."
+    },
+    {
+      "id": "9",
+      "name": "River Island Ruffle Dress",
+      "price": 590,
+      "img": "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/F68816s.jpg?im=Resize,width=750",
+      "description": "Ruffle detail mini dress from River Island, adds a playful yet elegant touch."
+    },
+    {
+      "id": "10",
+      "name": "Stradivarius Maxi Dress",
+      "price": 820,
+      "img": "https://static.e-stradivarius.net/assets/public/7df8/3f07/c4b54560991b/caa4fcad9746/07178115430-a1/07178115430-a1.jpg?ts=1746718207933&w=1082&f=auto",
+      "description": "Flowy maxi dress from Stradivarius, perfect for summer evenings or beach parties."
+    },
+    {
+      "id": "11",
+      "name": "H&M Lace Dress",
+      "price": 670,
+      "img": "https://image.hm.com/assets/hm/69/5a/695a5154b8c349e8076247261f2edf4f7e085998.jpg?imwidth=786",
+      "description": "Elegant lace dress from H&M, ideal for weddings or formal events."
+    },
+    {
+      "id": "12",
+      "name": "Mango Evening Dress",
+      "price": 1200,
+      "img": "https://i.pinimg.com/736x/14/5d/f2/145df2c150e4970ba067837b2f60fe83.jpg",
+      "description": "Sophisticated evening dress from Mango for classy night events."
+    },
+    {
+      "id": "13",
+      "name": "Forever 21 Denim Dress",
+      "price": 450,
+      "img": "https://www.forevernew.co.in//pub/media/catalog/product/o/l/oldimlall_onbody_29111701_f_1.jpg",
+      "description": "Casual denim dress from Forever 21, perfect for a laid-back day out."
+    },
+    {
+      "id": "14",
+      "name": "Zara Wrap Midi Dress",
+      "price": 680,
+      "img": "https://u-mercari-images.mercdn.net/photos/m78224027954_1.jpg",
+      "description": "Stylish wrap midi dress from Zara for casual or semi-formal occasions."
+    },
+    {
+      "id": "15",
+      "name": "Topshop Summer Dress",
+      "price": 500,
+      "img": "https://cdn.aboutstatic.com/file/images/aa14710fcc03cedc1e281f86e2596632.jpg?quality=75&height=480&width=360",
+      "description": "Lightweight summer dress from Topshop, perfect for sunny days."
+    },
+    {
+      "id": "16",
+      "name": "ASOS Floral Maxi Dress",
+      "price": 750,
+      "img": "https://images.asos-media.com/products/asos-design-high-neck-long-sleeve-maxi-dress-in-floral-black-print/207532203-1-floralprint?$n_640w$&wid=513&fit=constrain",
+      "description": "Elegant floral maxi dress from ASOS, perfect for spring and summer outings."
+    }
+  ],
+  "cart": [
+    {
+      "id": "2",
+      "name": "H&M A-Line Summer Dress",
+      "price": 350,
+      "img": "https://image.hm.com/assets/hm/a2/34/a234bba659ccc1b76310dfb4c8d758c8fd138339.jpg",
+      "description": "Lightweight A-line summer dress from H&M, perfect for casual outings or brunch.",
+      "quantity": 1
+    },
+    {
+      "id": "3",
+      "name": "Forever 21 Polka Dot Dress",
+      "price": 420,
+      "img": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/25109782/2024/7/29/697b49a9-ac8b-4c99-9cba-3d2a7abac0771722254779757-FOREVER-21-Yellow-Polka-Dots-Printed-Puff-Sleeves-Smocked-A--1.jpg",
+      "description": "Yellow polka dot dress from Forever 21 with puff sleeves and smocked waist for a cute, playful look.",
+      "quantity": 1
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "2",
+      "name": "H&M A-Line Summer Dress",
+      "price": 350,
+      "img": "https://image.hm.com/assets/hm/a2/34/a234bba659ccc1b76310dfb4c8d758c8fd138339.jpg",
+      "description": "Lightweight A-line summer dress from H&M, perfect for casual outings or brunch."
+    },
+    {
+      "id": "1",
+      "name": "Zara Floral Midi Dress",
+      "price": 499.99,
+      "img": "https://m.media-amazon.com/images/I/710GmqKxl6L._UY1100_.jpg",
+      "description": "A beautiful floral midi dress from Zara, perfect for spring and summer occasions."
+    }
+  ],
+  "orders": [
+    {
+      "id": "0e19",
+      "product": {
+        "id": "2",
+        "name": "H&M A-Line Summer Dress",
+        "price": 350,
+        "img": "https://image.hm.com/assets/hm/a2/34/a234bba659ccc1b76310dfb4c8d758c8fd138339.jpg",
+        "description": "Lightweight A-line summer dress from H&M, perfect for casual outings or brunch.",
+        "size": "XS"
+      },
+      "address": {
+        "name": "jjjjjj",
+        "phone": "9874563213",
+        "street": "ddd",
+        "city": "Ernakulam",
+        "pincode": "686662"
+      },
+      "orderDate": "2025-10-03T12:40:00.940Z",
+      "status": "pending"
+    },
+    {
+      "id": "9c1d",
+      "product": {
+        "id": "4",
+        "name": "Mango Sleeveless Dress",
+        "price": 550,
+        "img": "https://bougainvillealife.in/cdn/shop/files/2-2.jpg?v=1729060312",
+        "description": "Elegant sleeveless dress from Mango, great for evening events and parties.",
+        "size": "XS",
+        "quantity": 1
+      },
+      "address": {
+        "name": "Nandana",
+        "phone": "9874563213",
+        "street": "houseno11",
+        "city": "Ernakulam",
+        "pincode": "686662"
+      },
+      "orderDate": "2025-10-03T12:43:10.442Z",
+      "status": "pending"
+    },
+    {
+      "id": "8d3e",
+      "products": [
+        {
+          "id": "4",
+          "name": "Mango Sleeveless Dress",
+          "price": 550,
+          "img": "https://bougainvillealife.in/cdn/shop/files/2-2.jpg?v=1729060312",
+          "description": "Elegant sleeveless dress from Mango, great for evening events and parties.",
+          "size": "XS",
+          "quantity": 2
+        },
+        {
+          "id": "3",
+          "name": "Forever 21 Polka Dot Dress",
+          "price": 420,
+          "img": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/25109782/2024/7/29/697b49a9-ac8b-4c99-9cba-3d2a7abac0771722254779757-FOREVER-21-Yellow-Polka-Dots-Printed-Puff-Sleeves-Smocked-A--1.jpg",
+          "description": "Yellow polka dot dress from Forever 21 with puff sleeves and smocked waist for a cute, playful look.",
+          "quantity": 1
+        }
+      ],
+      "address": {
+        "name": "Anu",
+        "phone": "9874563213",
+        "street": "houseno11",
+        "city": "Ernakulam",
+        "pincode": "634211"
+      },
+      "date": "2025-10-03T13:52:38.041Z",
+      "total": 1520,
+      "status": "pending"
+    },
+    {
+      "id": "7686",
+      "product": {
+        "id": "11",
+        "name": "H&M Lace Dress",
+        "price": 670,
+        "img": "https://image.hm.com/assets/hm/69/5a/695a5154b8c349e8076247261f2edf4f7e085998.jpg?imwidth=786",
+        "description": "Elegant lace dress from H&M, ideal for weddings or formal events.",
+        "size": "XS"
+      },
+      "address": {
+        "name": "Ammu",
+        "phone": "9874563213",
+        "street": "houseno10",
+        "city": "Ernakulam",
+        "pincode": "686662"
+      },
+      "orderDate": "2025-10-03T13:53:50.634Z",
+      "status": "pending"
+    },
+    {
+      "id": "a732",
+      "product": {
+        "id": "6",
+        "name": "Bershka Striped Mini Dress",
+        "price": 480,
+        "img": "https://images.asos-media.com/products/bershka-strappy-tie-back-tiered-smock-mini-dress-in-stripe-multi/200616796-1-multi?$XXL$",
+        "description": "Trendy striped mini dress from Bershka, great for daytime outings.",
+        "size": "XS"
+      },
+      "address": {
+        "name": "Namitha",
+        "phone": "7645321980",
+        "street": "houseno11",
+        "city": "Ernakulam",
+        "pincode": "682041"
+      },
+      "orderDate": "2025-10-04T10:24:29.558Z",
+      "status": "pending"
+    },
+    {
+      "id": "cc43",
+      "products": [
+        {
+          "id": "1",
+          "name": "Zara Floral Midi Dress",
+          "price": 499.99,
+          "img": "https://m.media-amazon.com/images/I/710GmqKxl6L._UY1100_.jpg",
+          "description": "A beautiful floral midi dress from Zara, perfect for spring and summer occasions.",
+          "quantity": 2
+        }
+      ],
+      "address": {
+        "name": "Arunima",
+        "phone": "7645322198",
+        "street": "houseno10",
+        "city": "Ernakulam",
+        "pincode": "634211"
+      },
+      "date": "2025-10-04T10:25:17.690Z",
+      "total": 999.98,
+      "status": "pending"
+    }
+  ]
+}
